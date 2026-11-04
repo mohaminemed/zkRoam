@@ -39,7 +39,7 @@ The scripts submit transactions to the RPC endpoints listed in `networkFiles/top
 
 ## Important: run from the network directory
 
-The bundled configuration uses paths relative to `experiments/`, not relative to this `workload/` directory. Start every command from the network directory:
+The bundled configuration uses paths relative to `experiments/`. Start every command from the network directory:
 
 ```bash
 cd zkRoam/experiments
