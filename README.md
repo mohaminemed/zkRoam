@@ -145,7 +145,7 @@ Important fields include `proofs`, `aggregation_time_ms`, `aggregation_memory`, 
 
 ## Networked experiments
 
-see [net-heterogeneity](net-heterogeneity/workload/README.md)
+see [experiments](experiments/workload/README.md)
 
 ## References
 

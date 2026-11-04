@@ -9,7 +9,7 @@ network:
 sweep:
   nproofs: [8] #, 64, 128]          # CDRs per VMNO settlement (same sweep as zkroam_workload.py)
   runs: 1
-  mode: all             # stateless | stateful | batch | all
+  mode: all             # individual | batch | all
 
 workload:
   num_vmnos: 8          # same meaning as in zkroam_workload.py
