@@ -20,7 +20,7 @@ zkRoam is a proof-of-concept framework for privacy-preserving on-chain roaming s
 | `test/` | Foundry Solidity tests. |
 | `aggregation/aggregation_bn254/` | SnarkPack aggregation over BN254, compatible with EVM pairing precompiles. |
 | `aggregation/aggregation_bls12_381/` | SnarkPack aggregation over BLS12-381 for comparison experiments. |
-| `net-heterogeneity/` | Docker-based network heterogeneity experiments. |
+| `experiments/` | Docker-based network heterogeneity experiments. |
 
 ## Prerequisites
 
